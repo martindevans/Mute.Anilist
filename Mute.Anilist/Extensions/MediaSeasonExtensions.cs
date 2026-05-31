@@ -17,13 +17,11 @@ public static class MediaSeasonExtensions
     /// <returns></returns>
     public static MediaSeason MediaSeason(this DateOnly date)
     {
-        var month = DateTime.Now.Month;
-
-        return month switch
+        return date.Month switch
         {
-            >= 0 and <= 2 => Anilist.MediaSeason.Winter,
-            >= 3 and <= 5 => Anilist.MediaSeason.Spring,
-            >= 6 and <= 8 => Anilist.MediaSeason.Summer,
+            >= 1 and <= 3 => Anilist.MediaSeason.Winter,
+            >= 4 and <= 5 => Anilist.MediaSeason.Spring,
+            >= 7 and <= 9 => Anilist.MediaSeason.Summer,
             _ => Anilist.MediaSeason.Fall,
         };
     }
