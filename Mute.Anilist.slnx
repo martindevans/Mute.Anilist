@@ -1,4 +1,5 @@
 <Solution>
   <Project Path="Mute.Anilist.Terminal/Mute.Anilist.Terminal.csproj" />
+  <Project Path="Mute.Anilist.Tests/Mute.Anilist.Tests.csproj" Id="1a3a5e91-295b-4eb9-895b-10a5d3fc161c" />
   <Project Path="Mute.Anilist/Mute.Anilist.csproj" />
 </Solution>

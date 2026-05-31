@@ -5,3 +5,6 @@ Mute.Anilist.Terminal/obj
 
 Mute.Anilist/bin
 Mute.Anilist/obj
+/Mute.Anilist.Tests/bin
+/Mute.Anilist.Tests/obj
+/*.user
